@@ -1,0 +1,96 @@
+2026-03-24 13:15:58,405 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+%22distributor%22+Germany+-site%3Achina.com&num=10&start=0&hl=en
+2026-03-24 13:16:00,824 [INFO]   No more results found on this page.
+2026-03-24 13:16:11,512 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22auto+parts%22+%22importer%22+%22wholesale%22+Germany&num=10&start=0&hl=en
+2026-03-24 13:16:12,342 [WARNING] Request failed for https://www.google.com/search?q=%22auto+parts%22+%22importer%22+%22wholesale%22+Germany&num=10&start=0&hl=en: 403 Client Error: Forbidden for url: https://www.google.com/search?q=%22auto+parts%22+%22importer%22+%22wholesale%22+Germany&num=10&start=0&hl=en
+2026-03-24 13:16:12,347 [WARNING]   Skipping page 1 (request failed)
+2026-03-24 13:16:25,494 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22bearing+supplier%22+%22distributor%22+site%3A.de&num=10&start=0&hl=en
+2026-03-24 13:16:26,807 [INFO]   No more results found on this page.
+2026-03-24 13:16:26,907 [WARNING] No leads to save.
+2026-03-24 13:26:13,478 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+%22distributor%22+Germany+-site%3Achina.com&num=10&start=0&hl=en
+2026-03-24 13:26:15,637 [INFO]   No more results found on this page.
+2026-03-24 13:26:29,018 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+%22distributor%22+Germany+-site%3Achina.com&num=10&start=0&hl=en
+2026-03-24 13:26:40,235 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+%22distributor%22+Germany+-site%3Achina.com&num=10&start=0&hl=en
+2026-03-24 13:26:44,829 [INFO]   No more results found on this page.
+2026-03-24 13:29:12,468 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+%22distributor%22+Dubai+-site%3Aalibaba.com&num=10&start=0&hl=en
+2026-03-24 13:29:15,951 [INFO]   No more results found on this page.
+2026-03-24 13:29:29,673 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22auto+parts%22+%22importer%22+%22wholesale%22+Dubai&num=10&start=0&hl=en
+2026-03-24 13:29:30,911 [INFO]   No more results found on this page.
+2026-03-24 13:29:42,648 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22bearing+supplier%22+%22distributor%22&num=10&start=0&hl=en
+2026-03-24 13:29:44,729 [INFO]   No more results found on this page.
+2026-03-24 13:29:44,765 [WARNING] No leads to save.
+2026-03-24 13:38:19,661 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+distributor+Dubai+-alibaba.com+-amazon.com&num=10&start=0&hl=en
+2026-03-24 13:38:23,300 [INFO]   No more results found on this page.
+2026-03-24 13:38:36,079 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+supplier+UAE+site%3A.ae&num=10&start=0&hl=en
+2026-03-24 13:38:39,082 [INFO]   No more results found on this page.
+2026-03-24 13:38:48,534 [INFO]   Page 1 ¡ú https://www.google.com/search?q=%22wheel+hub+bearing%22+wholesaler+%22United+Arab+Emirates%22+contact&num=10&start=0&hl=en
+2026-03-24 13:38:49,951 [INFO]   No more results found on this page.
+2026-03-24 13:38:49,968 [WARNING] No leads to save.
+2026-03-24 13:44:31,967 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+distributor+Dubai+-alibaba.com+-amazon.com&num=10&start=0&hl=en
+2026-03-24 13:44:34,310 [INFO]   Primary strategy found nothing, trying fallbackâ€¦
+2026-03-24 13:44:34,336 [WARNING] 
+  No results on page 1.
+  HTML saved to: debug_empty_q0_p1.html
+  Open this file in your browser to see what Google returned.
+  If it shows a CAPTCHA page, wait and retry.
+  If it shows real results, the parser needs updating.
+
+2026-03-24 13:44:50,479 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+supplier+UAE&num=10&start=0&hl=en
+2026-03-24 13:44:51,737 [INFO]   Primary strategy found nothing, trying fallbackâ€¦
+2026-03-24 13:44:51,752 [WARNING] 
+  No results on page 1.
+  HTML saved to: debug_empty_q0_p1.html
+  Open this file in your browser to see what Google returned.
+  If it shows a CAPTCHA page, wait and retry.
+  If it shows real results, the parser needs updating.
+
+2026-03-24 13:45:05,973 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+wholesaler+%22United+Arab+Emirates%22+contact&num=10&start=0&hl=en
+2026-03-24 13:45:07,066 [INFO]   Primary strategy found nothing, trying fallbackâ€¦
+2026-03-24 13:45:07,070 [WARNING] 
+  No results on page 1.
+  HTML saved to: debug_empty_q0_p1.html
+  Open this file in your browser to see what Google returned.
+  If it shows a CAPTCHA page, wait and retry.
+  If it shows real results, the parser needs updating.
+
+2026-03-24 13:49:41,930 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+distributor+Dubai+-alibaba.com+-amazon.com&num=10&start=0&hl=en
+2026-03-24 13:49:43,184 [WARNING] Request failed for https://www.google.com/search?q=%22wheel+hub+bearing%22+distributor+Dubai+-alibaba.com+-amazon.com&num=10&start=0&hl=en: 403 Client Error: Forbidden for url: https://www.google.com/search?q=%22wheel+hub+bearing%22+distributor+Dubai+-alibaba.com+-amazon.com&num=10&start=0&hl=en
+2026-03-24 13:49:43,186 [WARNING]   Skipping page 1 (request failed)
+2026-03-24 13:49:57,197 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+supplier+UAE&num=10&start=0&hl=en
+2026-03-24 13:49:58,929 [INFO]   Primary strategy found nothing, trying fallbackâ€¦
+2026-03-24 13:49:58,932 [WARNING] 
+  No results on page 1.
+  HTML saved to: debug_empty_q0_p1.html
+  Open this file in your browser to see what Google returned.
+  If it shows a CAPTCHA page, wait and retry.
+  If it shows real results, the parser needs updating.
+
+2026-03-24 13:50:10,260 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+wholesaler+%22United+Arab+Emirates%22+contact&num=10&start=0&hl=en
+2026-03-24 13:50:11,654 [INFO]   Primary strategy found nothing, trying fallbackâ€¦
+2026-03-24 13:50:11,662 [WARNING] 
+  No results on page 1.
+  HTML saved to: debug_empty_q0_p1.html
+  Open this file in your browser to see what Google returned.
+  If it shows a CAPTCHA page, wait and retry.
+  If it shows real results, the parser needs updating.
+
+2026-03-24 13:52:20,908 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+distributor+Dubai+-alibaba.com+-amazon.com&num=10&start=0&hl=en
+2026-03-24 13:52:26,006 [WARNING] Request failed for https://www.google.com/search?q=%22wheel+hub+bearing%22+distributor+Dubai+-alibaba.com+-amazon.com&num=10&start=0&hl=en: ('Connection aborted.', ConnectionResetError(10054, 'è¿œç¨‹ä¸»æœºå¼ºè¿«å…³é—­äº†ä¸€ä¸ªçŽ°æœ‰çš„è¿žæŽ¥ã€‚', None, 10054, None))
+2026-03-24 13:52:26,009 [WARNING]   Skipping page 1 (request failed)
+2026-03-24 13:52:38,596 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+supplier+UAE&num=10&start=0&hl=en
+2026-03-24 13:52:39,393 [INFO]   Primary strategy found nothing, trying fallbackâ€¦
+2026-03-24 13:52:39,396 [WARNING] 
+  No results on page 1.
+  HTML saved to: debug_empty_q0_p1.html
+  Open this file in your browser to see what Google returned.
+  If it shows a CAPTCHA page, wait and retry.
+  If it shows real results, the parser needs updating.
+
+2026-03-24 13:52:50,399 [INFO]   Page 1 â†’ https://www.google.com/search?q=%22wheel+hub+bearing%22+wholesaler+%22United+Arab+Emirates%22+contact&num=10&start=0&hl=en
+2026-03-24 13:52:50,665 [INFO]   Primary strategy found nothing, trying fallbackâ€¦
+2026-03-24 13:52:50,685 [WARNING] 
+  No results on page 1.
+  HTML saved to: debug_empty_q0_p1.html
+  Open this file in your browser to see what Google returned.
+  If it shows a CAPTCHA page, wait and retry.
+  If it shows real results, the parser needs updating.
+
